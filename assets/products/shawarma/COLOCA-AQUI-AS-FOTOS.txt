@@ -1,0 +1,6 @@
+FOTOS DE: SHAWARMA
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Shawarma de Frango  ->  shawarma-de-frango.png
+   Shawarma de Carne  ->  shawarma-de-carne.png

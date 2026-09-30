@@ -1,0 +1,9 @@
+FOTOS DE: COMBOS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Combo 1  ->  combo-1.png
+   Combo 2  ->  combo-2.png
+   Combo 3  ->  combo-3.png
+   Combo 4  ->  combo-4.png
+   Combo 5  ->  combo-5.png

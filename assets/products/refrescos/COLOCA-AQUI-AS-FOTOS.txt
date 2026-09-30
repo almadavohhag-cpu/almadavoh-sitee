@@ -1,0 +1,21 @@
+FOTOS DE: BEBIDAS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Refresco Lata  ->  refresco-lata.png
+   Refresco Botija  ->  refresco-botija.png
+   Capy Lata  ->  capy-lata.png
+   Capy Botija  ->  capy-botija.png
+   Água Bonaqua Pequena  ->  agua-bonaqua-pequena.png
+   Água Bonaqua Grande  ->  agua-bonaqua-grande.png
+   Água Vumba Pequena  ->  agua-vumba-pequena.png
+   Água Vumba Grande  ->  agua-vumba-grande.png
+   Red Bull  ->  red-bull.png
+   Compal Grande  ->  compal-grande.png
+   Compal Médio  ->  compal-medio.png
+   Compal Pequeno  ->  compal-pequeno.png
+   Ceres Grande  ->  ceres-grande.png
+   Ceres Médio  ->  ceres-medio.png
+   Ceres Pequeno  ->  ceres-pequeno.png
+   Refresco 1L  ->  refresco-1l.png
+   Refresco 2L  ->  refresco-2l.png

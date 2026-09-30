@@ -1,0 +1,14 @@
+FOTOS DE: PIZZAS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Mexicana  ->  mexicana.png
+   Pizza de Frango  ->  pizza-de-frango.png
+   4 Estações  ->  4-estacoes.png
+   Pizza de Mariscos  ->  pizza-de-mariscos.png
+   Pizza Vulcão de Carnes  ->  pizza-vulcao-de-carnes.png
+   Pizza Duas Camadas  ->  pizza-duas-camadas.png
+   Pizza 1 Metro  ->  pizza-1-metro.png
+   Pizza de Atum  ->  pizza-de-atum.png
+   Pizza de Estrogonoff  ->  pizza-de-estrogonoff.png
+   Pizza Almadavoh  ->  pizza-almadavoh.png

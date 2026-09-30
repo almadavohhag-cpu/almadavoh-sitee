@@ -1,0 +1,12 @@
+FOTOS DE: HAMBÚRGUERES
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Simples  ->  simples.png
+   Clássico  ->  classico.png
+   Macon Burguer  ->  macon-burguer.png
+   Mozarela Chesse Burguer  ->  mozarela-chesse-burguer.png
+   Pizza Burguer  ->  pizza-burguer.png
+   Meat Burguer  ->  meat-burguer.png
+   Chicken Burguer  ->  chicken-burguer.png
+   Mozarela Chicken  ->  mozarela-chicken.png

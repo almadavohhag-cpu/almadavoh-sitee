@@ -1,0 +1,11 @@
+LOGOTIPO DO SITE
+
+Ficheiros desta pasta (já estão aqui, com o logotipo da Almadavoh):
+   logo.png     -> o logotipo (fundo transparente). Aparece no ecrã de abertura,
+                   no topo do site e no rodapé.
+   favicon.png  -> versão quadrada do logotipo. É o ícone pequeno que aparece
+                   no separador do browser.
+
+Para trocar o logotipo: substitui o logo.png (e o favicon.png) por novos ficheiros
+com EXATAMENTE estes mesmos nomes.
+Recomendado: PNG com fundo transparente, cerca de 400 px de largura.

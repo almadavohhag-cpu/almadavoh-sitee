@@ -1,0 +1,7 @@
+FOTOS DE: CACHORROS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Cachorro Simples  ->  cachorro-simples.png
+   Cachorro Clássico  ->  cachorro-classico.png
+   Cachorro Almadavoh  ->  cachorro-almadavoh.png

@@ -1,0 +1,7 @@
+FOTOS DE: BOLOS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Fatia de Chocolate  ->  fatia-de-chocolate.png
+   Fatia de Maracujá  ->  fatia-de-maracuja.png
+   Bolas de Berlim  ->  bolas-de-berlim.png

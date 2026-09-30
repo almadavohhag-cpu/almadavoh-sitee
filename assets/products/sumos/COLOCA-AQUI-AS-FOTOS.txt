@@ -1,0 +1,9 @@
+FOTOS DE: SUMOS NATURAIS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Sumo de Laranja  ->  sumo-de-laranja.png
+   Sumo de Maracujá  ->  sumo-de-maracuja.png
+   Sumo de Ananás  ->  sumo-de-ananas.png
+   Sumo de Morango  ->  sumo-de-morango.png
+   Mistura de Frutas  ->  mistura-de-frutas.png

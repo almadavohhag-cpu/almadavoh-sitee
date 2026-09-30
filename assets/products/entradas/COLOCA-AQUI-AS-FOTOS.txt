@@ -1,0 +1,9 @@
+FOTOS DE: ENTRADAS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   3 Chamussas  ->  3-chamussas.png
+   3 Rissóis  ->  3-rissois.png
+   3 Coxinhas  ->  3-coxinhas.png
+   Sopa de Legumes  ->  sopa-de-legumes.png
+   Sopa de Abóbora  ->  sopa-de-abobora.png

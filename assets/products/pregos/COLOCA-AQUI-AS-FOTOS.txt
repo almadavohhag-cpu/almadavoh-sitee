@@ -1,0 +1,7 @@
+FOTOS DE: PREGOS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Prego Simples  ->  prego-simples.png
+   Prego Almadavoh  ->  prego-almadavoh.png
+   Prego no Prato  ->  prego-no-prato.png

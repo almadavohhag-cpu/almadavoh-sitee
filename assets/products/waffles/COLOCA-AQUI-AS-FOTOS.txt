@@ -1,0 +1,12 @@
+FOTOS DE: WAFFLES
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Esse 500  ->  esse-500.jpg
+   Waffle 400  ->  waffle-400.jpg
+   Waffle 350  ->  waffle-350.jpg
+   Waffle 300  ->  waffle-300.jpg
+   Waffle 250  ->  waffle-250.jpg
+
+Já têm foto real: Esse 500, Waffle 400, Waffle 350 e Waffle 250. O Waffle 300 usa uma foto recortada do cartaz.
+Para pôr uma foto melhor: guarda-a aqui com o mesmo nome. Se for .png, ela passa à frente da .jpg.

@@ -1,0 +1,29 @@
+FOTOS DE: SORVETES E MILKSHAKES
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Cone Normal  ->  cone-normal.jpg
+   Cone Especial  ->  cone-especial.jpg
+   Cone Baunilha com Granulados de Chocolate  ->  cone-baunilha-com-granulados-de-chocolate.jpg
+   Cone Baunilha com Granulados Coloridos  ->  cone-baunilha-com-granulados-coloridos.jpg
+   Cone Caramelo  ->  cone-caramelo.jpg
+   Cone Chocolate  ->  cone-chocolate.jpg
+   Cone Chocolate e Amêndoas  ->  cone-chocolate-e-amendoas.jpg
+   Cone Baunilha, Caramelo e Amêndoas  ->  cone-baunilha-caramelo-e-amendoas.jpg
+   Cone Mistura  ->  cone-mistura.jpg
+   Copo de Baunilha  ->  copo-de-baunilha.jpg
+   Copo de Morango  ->  copo-de-morango.jpg
+   Copo Baunilha com Granulados Coloridos  ->  copo-baunilha-com-granulados-coloridos.jpg
+   Copo Baunilha com Granulados Crocantes  ->  copo-baunilha-com-granulados-crocantes.jpg
+   Copo Chocolate com Cobertura  ->  copo-chocolate-com-cobertura.jpg
+   Copo Caramelo com Cobertura  ->  copo-caramelo-com-cobertura.jpg
+   Copo Chocolate e Amêndoas  ->  copo-chocolate-e-amendoas.jpg
+   Copo Mistura Baunilha e Morango  ->  copo-mistura-baunilha-e-morango.jpg
+   Milkshake de Baunilha  ->  milkshake-de-baunilha.jpg
+   Milkshake de Morango  ->  milkshake-de-morango.jpg
+   Milkshake de Oreo  ->  milkshake-de-oreo.jpg
+   Milkshake de Chocolate  ->  milkshake-de-chocolate.jpg
+   Milkshake de Menta  ->  milkshake-de-menta.jpg
+
+As fotos que já estão aqui (.jpg) foram recortadas dos cartazes que enviaste.
+Para pôr uma foto melhor: guarda-a aqui com o mesmo nome. Se for .png, ela passa à frente da .jpg.

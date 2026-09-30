@@ -1,0 +1,12 @@
+FOTOS DE: EXTRAS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Salada  ->  salada.png
+   Batata  ->  batata.png
+   Arroz  ->  arroz.png
+   Legumes  ->  legumes.png
+   Salada de Frango  ->  salada-de-frango.png
+   Salada Grega  ->  salada-grega.png
+   Take Away  ->  take-away.png
+   Capy  ->  capy.png

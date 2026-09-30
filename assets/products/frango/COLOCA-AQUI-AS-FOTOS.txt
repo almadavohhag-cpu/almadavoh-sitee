@@ -1,0 +1,19 @@
+FOTOS DE: FRANGO
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   2 Pedaços + Batata  ->  2-pedacos-batata.png
+   4 Pedaços + Batata  ->  4-pedacos-batata.png
+   6 Pedaços + Batata  ->  6-pedacos-batata.png
+   8 Pedaços + Batata  ->  8-pedacos-batata.png
+   10 Pedaços + Batata  ->  10-pedacos-batata.png
+   1/4 Frango + Batata + Salada  ->  1-4-frango-batata-salada.png
+   1/4 Frango + Arroz + Batata + Salada  ->  1-4-frango-arroz-batata-salada.png
+   1/2 Frango + Batata + Salada  ->  1-2-frango-batata-salada.png
+   1 Frango + Batata + Salada  ->  1-frango-batata-salada.png
+   1/4 Frango Frito + Batata + Salada  ->  1-4-frango-frito-batata-salada.png
+   1/4 Frango Frito + Batata + Arroz + Salada  ->  1-4-frango-frito-batata-arroz-salada.png
+   1/2 Frango Frito + Batata + Salada  ->  1-2-frango-frito-batata-salada.png
+   1 Frango Frito + Batata + Salada  ->  1-frango-frito-batata-salada.png
+   Asinhas Grelhadas  ->  asinhas-grelhadas.png
+   Asinhas Panadas  ->  asinhas-panadas.png

@@ -1,0 +1,10 @@
+FOTOS DE: PRATOS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Bife  ->  bife.png
+   T-Bone  ->  t-bone.png
+   Peixe Grelhado  ->  peixe-grelhado.png
+   Camarão Grelhado  ->  camarao-grelhado.png
+   Lulas Grelhadas ao Molho de Manteiga  ->  lulas-grelhadas-ao-molho-de-manteiga.png
+   Costeletas de Porco (1kg)  ->  costeletas-de-porco-1kg.png

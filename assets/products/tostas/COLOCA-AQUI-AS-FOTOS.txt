@@ -1,0 +1,8 @@
+FOTOS DE: TOSTAS
+
+Coloca aqui uma foto por prato, com EXATAMENTE estes nomes (a terminar em .png, .jpg ou .webp):
+
+   Tosta de Atum  ->  tosta-de-atum.png
+   Tosta de Queijo  ->  tosta-de-queijo.png
+   Tosta Mista  ->  tosta-mista.png
+   Tosta de Fiambre  ->  tosta-de-fiambre.png
